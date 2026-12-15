@@ -1,0 +1,275 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "威廉・亨特講課出席證明（倫敦，1755） / William Hunter's Lecture Attendance Certificate (London, 1755) — Wellcome Collection, EPH/36/22",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "These are to certify that ... hath ... attended ... courses of my anatomical and chirurgical lectures : London ... 17... / William Hunter.",
+    "catalogue": "https://wellcomecollection.org/works/b2rgasc6",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b17515300",
+    "manifest_sha256": "9cc16be3ac0a4d28542bea74b5e070bb74c26d851ab528bff697236f7eba86e2",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH/36/22; b17515300",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b17515300/canvases/b17515300_EPH_36_22_0001.jp2",
+      "label": "1",
+      "image_sha256": "1ed5012f792f534853b287d3d47f73ba63f2a7d1272b1feda2a3fc4179f5521f",
+      "state": "reviewed",
+      "note": "Three lines on the portrait pedestal belong to the engraved likeness. Their height, frame and position separate them from the course form below. The ornate first line is engraved. A lighter handwritten recipient and occupation fill the two ruled spaces below it. The interleaved engraved and entered words make a single sentence across the two lines. A printed ending on the left and a signature on the right share the horizontal band. Printed London at left, handwritten day and month, a printed 17 and the entered final two year digits are read together.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "WILLIAM",
+          "layer": "graphic-label",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            237,
+            387,
+            3373,
+            3209
+          ],
+          "region": "upper-design-and-pedestal"
+        },
+        {
+          "id": "p0001-r01-l002",
+          "text": "HARVEY",
+          "layer": "graphic-label",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            237,
+            387,
+            3373,
+            3209
+          ],
+          "region": "upper-design-and-pedestal"
+        },
+        {
+          "id": "p0001-r01-l003",
+          "text": "M. D.",
+          "layer": "graphic-label",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            237,
+            387,
+            3373,
+            3209
+          ],
+          "region": "upper-design-and-pedestal"
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "These are to Certify that",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            450,
+            3331,
+            3228,
+            3859
+          ],
+          "region": "panel-first-two-lines",
+          "structural_note": "Engraved formula above the ruled entry."
+        },
+        {
+          "id": "p0001-r02-l002",
+          "text": "Mr Richard Colmer Surgeon",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 11,
+              "end": 17,
+              "reading": "Colmer",
+              "candidates": [
+                "Colner"
+              ],
+              "reason": "The initial open curve is faint at its left, and the connected low strokes after l are compressed."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 1,
+              "kind": "superscript",
+              "form": "r",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "Handwritten entry. The r of Mr is raised. A physical interruption of the rule falls between given name and surname.",
+          "source_region_bbox": [
+            450,
+            3331,
+            3228,
+            3859
+          ],
+          "region": "panel-first-two-lines",
+          "table_cells": {
+            "address": "Mr",
+            "given_name": "Richard",
+            "surname_as_read": "Colmer",
+            "occupation": "Surgeon"
+          }
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "hath diligently attended two Courses",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The words diligently and two fill the spaces between engraved words.",
+          "source_region_bbox": [
+            423,
+            3809,
+            3223,
+            4296
+          ],
+          "region": "panel-next-two-lines",
+          "source_segments": [
+            "hath",
+            "diligently",
+            "attended",
+            "two",
+            "Courses"
+          ],
+          "table_cells": {
+            "qualifier": "diligently",
+            "courses_as_written": "two"
+          }
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "of my Anatomical and Chirurgical",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            423,
+            3809,
+            3223,
+            4296
+          ],
+          "region": "panel-next-two-lines"
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "LECTURES.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            442,
+            4227,
+            3305,
+            4520
+          ],
+          "region": "panel-lower-left-and-right"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "William Hunter.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "Signature to the right of LECTURES.",
+          "source_region_bbox": [
+            442,
+            4227,
+            3305,
+            4520
+          ],
+          "region": "panel-lower-left-and-right",
+          "table_cells": {
+            "signature": "William Hunter"
+          }
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "London 21st April 1755.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 9,
+              "kind": "superscript",
+              "form": "st",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The ordinal ending is raised. The year combines the printed 17 and manuscript 55.",
+          "source_region_bbox": [
+            434,
+            4508,
+            3242,
+            4845
+          ],
+          "region": "panel-foot",
+          "table_cells": {
+            "place": "London",
+            "day": "21st",
+            "month": "April",
+            "year": "1755"
+          },
+          "source_segments": [
+            "London",
+            "21st",
+            "April",
+            "1755."
+          ]
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25220303",
+  "concept_doi": "10.5281/zenodo.25220302"
+}

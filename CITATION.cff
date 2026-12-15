@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "威廉・亨特講課出席證明（倫敦，1755） / William Hunter's Lecture Attendance Certificate (London, 1755) — Wellcome Collection, EPH/36/22",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "William Hunter’s London certificate of 21 April 1755 records a surgeon’s attendance at two courses of anatomical and chirurgical lectures. The engraved form in Wellcome Collection (EPH/36/22) shows how a lecturer documented attendance by filling in the student’s name, occupation and number of courses. It offers evidence for the history of medical education and credentials in eighteenth-century London. The transcription covers the single digitised face in 10 units. Diplomatic and reading-order TXT, JSON, TEI XML and annotation TSV link the text to the source through shared identifiers. Both AI readings were checked against the image. Uncertain readings are marked. No expert review has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "數位人文",
+    "Digital Humanities",
+    "醫學教育",
+    "Medical Education",
+    "英國醫學史",
+    "British Medical History",
+    "解剖學史",
+    "History of Anatomy",
+    "外科史",
+    "History of Surgery",
+    "倫敦",
+    "London",
+    "修課證明",
+    "Attendance Certificates",
+    "威廉亨特",
+    "William Hunter"
+  ],
+  "doi": "10.5281/zenodo.25220303",
+  "url": "https://doi.org/10.5281/zenodo.25220303"
+}
